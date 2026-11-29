@@ -1,3 +1,7 @@
+## v1.57.0 - 2026-11-29
+### Features
+- 7f702e0 feat: add function scaling policies and IAM bindings ([#77](https://github.com/terraform-yacloud-modules/terraform-yandex-function/pull/77))
+
 ## v1.56.0 - 2026-11-20
 ### Miscellaneous
 - 93c4a0e ci: pin bridgecrewio/checkov-action to major tag v12 ([#76](https://github.com/terraform-yacloud-modules/terraform-yandex-function/pull/76))
